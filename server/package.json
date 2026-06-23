@@ -1,0 +1,21 @@
+{
+  "name": "switchboard-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend for SWITCHBOARD BBS — Field Instrument Nº037. Shared, multiplayer message base.",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed-cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}

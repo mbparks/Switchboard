@@ -1,5 +1,13 @@
 # Handoff: Switchboard BBS — Backend Implementation
 
+> **Status:** the backend described in this handoff is implemented in
+> [`server/`](server/). It's a Node + Express + SQLite (`node:sqlite`) +
+> WebSocket service that fulfills the store contract below, and it serves the
+> existing frontend so the whole board runs from one origin. The browser store
+> (`bbs-store.jsx`) is now network-backed instead of `localStorage`-backed.
+> Quick start: `cd server && npm install && npm start`, then open
+> <http://localhost:3000>. See [`server/README.md`](server/README.md).
+
 ## Overview
 **Switchboard** is a dial-up-style bulletin board system (BBS) — Field Instrument Nº 037 for the mbparks.com maker community. It's a web app with a connect/login sequence, eight message areas ("bases"), threaded reading + posting, a new-topic composer, per-user rank progression, profiles, and a "who's online" view, all wrapped in a CRT terminal aesthetic.
 
